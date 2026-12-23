@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="warm">
+<html lang="tr" data-theme="warm">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Happy Birthday, Dad</title>
-  <meta name="description" content="A birthday tribute for my dad.">
+  <title>Doğum Gününüz Kutlu Olsun Baba</title>
+  <meta name="description" content="Babam için bir doğum günü armağanı.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
     <meta name="theme-color" content="#FAF8F5">
-  <!-- REPLACE the address below with your real site address so the shared link shows a photo preview -->
+  <!-- DEĞİŞTİR: paylaşılan bağlantıda fotoğraf görünsün diye aşağıdaki adresi kendi site adresinle değiştir -->
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Happy Birthday, Dad">
-  <meta property="og:description" content="A birthday tribute for my dad.">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Doğum Gününüz Kutlu Olsun Baba">
+  <meta property="og:description" content="Babam için hazırladığım küçük bir armağan.">
   <meta property="og:image" content="https://SITE-ADRESIN.vercel.app/assets/hero-photo.jpg">
   <script>document.documentElement.classList.add('js');</script>
   <style>
@@ -150,100 +150,99 @@ h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); margin-bottom: 1rem; }
 </head>
 <body>
 
-  <!-- 1. NAV -->
+  <!-- 1. ÜST MENÜ -->
   <header class="nav">
     <div class="nav__inner">
-      <a href="#top" class="nav__brand">Dad · Birthday Tribute</a>
-      <nav class="nav__links" aria-label="Sections">
-        <a href="#memories">Memories</a>
-        <a href="#messages">My Wish</a>
-        <a href="#appreciation">Appreciation</a>
-        <a class="lang" href="tr.html" hreflang="tr" lang="tr">Türkçe</a>
-        <button class="theme-toggle" id="themeToggle" type="button" data-warm="Warm" data-modern="Modern" aria-label="Switch color theme">Warm</button>
+      <a href="#top" class="nav__brand">Baba · Doğum Günü</a>
+      <nav class="nav__links" aria-label="Bölümler">
+        <a href="#memories">Anılar</a>
+        <a href="#messages">Dileğim</a>
+        <a href="#appreciation">Takdir</a>
+        <a class="lang" href="index.html" hreflang="en" lang="en">English</a>
+        <button class="theme-toggle" id="themeToggle" type="button" data-warm="Sıcak" data-modern="Modern" aria-label="Renk temasını değiştir">Sıcak</button>
       </nav>
     </div>
   </header>
 
   <main id="top">
 
-    <!-- 2. HERO -->
+    <!-- 2. KARŞILAMA -->
     <section class="hero container">
-      <p class="eyebrow">For my dad</p>
+      <p class="eyebrow">Babam için</p>
       <figure class="frame hero__photo">
-        <!-- REPLACE: assets/hero-photo.jpg -->
-        <img src="assets/hero-photo.jpg" alt="Portrait of my dad" onerror="this.parentElement.classList.add('missing')">
+        <!-- DEĞİŞTİR: assets/hero-photo.jpg -->
+        <img src="assets/hero-photo.jpg" alt="Babamın portresi" onerror="this.parentElement.classList.add('missing')">
       </figure>
-      <h1>Happy Birthday, Dad</h1>
-      <!-- EDIT: subheadline (English / Türkçe) -->
-      <p class="lead">Thank you for being my strength and my steady support. Everything I am is built on the way you have cared for our family.</p>
-      <a href="#memories" class="btn">View Memories</a>
+      <h1>Doğum Gününüz Kutlu Olsun Baba</h1>
+      <!-- DÜZENLE: alt başlık -->
+      <p class="lead">Gücüm ve en sağlam desteğim olduğun için teşekkür ederim. Olduğum her şey, ailemize gösterdiğin özenin üzerine kuruldu.</p>
+      <a href="#memories" class="btn">Anılara Göz At</a>
     </section>
 
-    <!-- 3. MEMORIES -->
+    <!-- 3. ANILAR -->
     <section id="memories" class="section container reveal">
-      <h2>Our Memories</h2>
-      <!-- EDIT: put your video at assets/memories.mp4 (optional cover image: assets/video-poster.jpg) and change this caption -->
+      <h2>Anılarımız</h2>
+      <!-- DÜZENLE: videonu assets/memories.mp4 olarak koy (isteğe bağlı kapak resmi: assets/video-poster.jpg) ve bu alt yazıyı değiştir -->
       <figure class="frame video">
         <video id="memVideo" controls playsinline preload="metadata" poster="assets/video-poster.jpg">
           <source src="assets/memories.mp4" type="video/mp4" onerror="this.closest('.video').classList.add('missing')">
         </video>
-        <button class="video__tap" id="videoTap" type="button" hidden>Tap to play with sound</button>
+        <button class="video__tap" id="videoTap" type="button" hidden>Sesli oynatmak için dokun</button>
       </figure>
-      <p class="video__cap">A few of our favourite moments.</p>
+      <p class="video__cap">En sevdiğimiz anlardan birkaçı.</p>
     </section>
 
-    <!-- 4. MESSAGES -->
+    <!-- 4. MESAJLAR -->
     <section id="messages" class="section container reveal">
-      <h2>A Birthday Wish</h2>
+      <h2>Doğum Günü Dileğim</h2>
       <div class="grid grid--1">
-        <blockquote class="note"><p>Happy birthday, Dad. Thank you for everything. I am so lucky to be your child.</p><cite>Your child</cite></blockquote>
+        <!-- DÜZENLE: kendi mesajını ve adını yaz -->
+        <blockquote class="note"><p>İyi ki doğdun baba. Her şey için teşekkür ederim, iyi ki benim babamsın.</p><cite>Evladın</cite></blockquote>
       </div>
     </section>
 
-    <!-- 5. APPRECIATION -->
+    <!-- 5. TAKDİR -->
     <section id="appreciation" class="section container reveal">
-      <h2>Why We Appreciate You</h2>
+      <h2>Seni Neden Takdir Ediyorum</h2>
       <div class="grid grid--4">
-        <!-- EDIT: titles and descriptions -->
         <article class="card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6l8-3z"/></svg>
-          <h3>Your strength</h3><p>You carry hard days quietly so that I never have to worry.</p>
+          <h3>Gücün</h3><p>Zor günleri sessizce omuzlarsın, ben hiç endişelenmeyeyim diye.</p>
         </article>
         <article class="card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>
-          <h3>Your care</h3><p>You show love through the little things you do every single day.</p>
+          <h3>Şefkatin</h3><p>Sevgini her gün yaptığın küçük şeylerle gösterirsin.</p>
         </article>
         <article class="card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 012 2v12a2 2 0 00-2-2H4V5zM20 5h-6a2 2 0 00-2 2v12a2 2 0 012-2h6V5z"/></svg>
-          <h3>Your wisdom</h3><p>The lessons you gave me still guide every choice I make.</p>
+          <h3>Bilgeliğin</h3><p>Bana verdiğin dersler, aldığım her kararda hâlâ yol gösteriyor.</p>
         </article>
         <article class="card">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9z"/></svg>
-          <h3>Your home</h3><p>You made a place where everyone always feels welcome.</p>
+          <h3>Yuvan</h3><p>Herkesin kendini hoş karşılanmış hissettiği bir yuva kurdun.</p>
         </article>
       </div>
     </section>
 
-    <!-- 6. CLOSING -->
+    <!-- 6. KAPANIŞ -->
     <section class="section container closing reveal">
-      <button class="btn" id="openNote" type="button" aria-expanded="false" aria-controls="finalNote">Open My Birthday Message</button>
+      <button class="btn" id="openNote" type="button" aria-expanded="false" aria-controls="finalNote">Doğum Günü Mesajımı Aç</button>
       <div class="final" id="finalNote" hidden>
-        <!-- EDIT: your own video message goes at assets/my-message.mp4 (optional cover image: assets/message-poster.jpg) -->
+        <!-- DÜZENLE: kendi video mesajını assets/my-message.mp4 olarak koy (isteğe bağlı kapak resmi: assets/message-poster.jpg) -->
         <figure class="frame video">
           <video id="msgVideo" controls playsinline preload="metadata" poster="assets/message-poster.jpg">
             <source src="assets/my-message.mp4" type="video/mp4" onerror="this.closest('.video').classList.add('missing')">
           </video>
         </figure>
-        <!-- EDIT: closing words under your video -->
-        <p>Dad, may this new year bring you health, peace and the joy you have given me for so long. I love you more than words can hold.</p>
-        <p class="sign">Happy birthday, Dad.</p>
+        <!-- DÜZENLE: videonun altındaki kapanış sözleri -->
+        <p>Baba, yeni yaşın sana sağlık, huzur ve bunca zamandır bana verdiğin neşeyi getirsin. Seni kelimelerin anlatabileceğinden çok seviyorum.</p>
+        <p class="sign">Doğum gününüz kutlu olsun, Baba.</p>
       </div>
       <canvas id="sparkles" aria-hidden="true"></canvas>
     </section>
   </main>
 
-  <!-- 8. FOOTER -->
-  <footer class="footer">Made with love for Dad · 2026</footer>
+  <footer class="footer">Babam için sevgiyle yapıldı · 2026</footer>
 
   
   
