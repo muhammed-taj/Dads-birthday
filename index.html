@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <meta name="theme-color" content="#FAF8F5">
+    <meta name="theme-color" content="#14213D">
   <!-- DEĞİŞTİR: paylaşılan bağlantıda fotoğraf görünsün diye aşağıdaki adresi kendi site adresinle değiştir -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
@@ -146,7 +146,8 @@ h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); margin-bottom: 1rem; }
 .final .video { margin-bottom: 2rem; }
 .final p { max-width: 36rem; margin-inline: auto; }
 
-  </style>
+  :root[data-theme="warm"]{--bg:#14213D;--surface:#1B2A4A;--card:#1F2F52;--text:#F5F1E8;--muted:#C3C9D9;--accent:#E6B75C;--border:#33446B}:root[data-theme="warm"] .btn,:root[data-theme="warm"] .video__tap{color:#14213D}
+</style>
 </head>
 <body>
 
@@ -159,7 +160,7 @@ h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); margin-bottom: 1rem; }
         <a href="#messages">Dileğim</a>
         <a href="#appreciation">Takdir</a>
         <a class="lang" href="index.html" hreflang="en" lang="en">English</a>
-        <button class="theme-toggle" id="themeToggle" type="button" data-warm="Sıcak" data-modern="Modern" aria-label="Renk temasını değiştir">Sıcak</button>
+        <button class="theme-toggle" id="themeToggle" type="button" data-warm="Gece" data-modern="Modern" aria-label="Renk temasını değiştir">Sıcak</button>
       </nav>
     </div>
   </header>
@@ -173,7 +174,7 @@ h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); margin-bottom: 1rem; }
         <!-- DEĞİŞTİR: assets/hero-photo.jpg -->
         <img src="assets/hero-photo.jpg" alt="Babamın portresi" onerror="this.parentElement.classList.add('missing')">
       </figure>
-      <h1>Doğum Gününüz Kutlu Olsun Baba</h1>
+      <h1>Başımın çınarı, iyi ki doğdun Baba</h1>
       <!-- DÜZENLE: alt başlık -->
       <p class="lead">Gücüm ve en sağlam desteğim olduğun için teşekkür ederim. Olduğum her şey, ailemize gösterdiğin özenin üzerine kuruldu.</p>
       <a href="#memories" class="btn">Anılara Göz At</a>
